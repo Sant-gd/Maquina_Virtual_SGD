@@ -1,0 +1,15 @@
+# Ejecutables
+*.exe
+*.out
+
+# Archivos objeto
+*.o
+*.obj
+
+# Temporales
+*.tmp
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
